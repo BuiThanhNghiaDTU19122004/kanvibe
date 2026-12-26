@@ -100,7 +100,7 @@
     "reflect-metadata": "^0.2.2",
     "tsx": "^4.23.15",
     "typeorm": "^0.3.31",
-    "ws": "^8.22.0"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@electron/rebuild": "^4.2.0",
